@@ -1,0 +1,37 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url(minimalist-3d-world-map-featuring-260nw-2609820493.jpg);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+    border-radius: 2em;
+    width: 400px;
+}
+
+img{
+    border-radius: 2em;
+    border: 2px solid black;
+}
+
+.container h1{
+    display: flex;
+    justify-content: center;
+}
+
+.container h2{
+    display: flex;
+    justify-content: center;
+}
+
+.container img{
+    display: flex;
+    justify-content: center;
+}

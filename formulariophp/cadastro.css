@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #839074, #5f6f52);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cadastro-box {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.cadastro-box h2 {
+    margin-bottom: 20px;
+    color: #5f6f52;
+}
+
+.cadastro-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.cadastro-box input:focus {
+    border-color: #839074;
+    box-shadow: 0 0 5px #839074;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 8px 0;
+    font-size: 14px;
+    gap: 5px;
+}
+
+.check input {
+    cursor: pointer;
+}
+
+.check label {
+    cursor: pointer;
+    color: #333;
+}
+
+.cadastro-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #839074;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cadastro-box button:hover {
+    background-color: #5f6f52;
+    transform: scale(1.05);
+}
+
+.cadastro-box p {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.cadastro-box a {
+    color: #839074;
+    text-decoration: none;
+}
+
+.cadastro-box a:hover {
+    text-decoration: underline;
+}

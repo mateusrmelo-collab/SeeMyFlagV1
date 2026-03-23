@@ -1,0 +1,49 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(minimalist-3d-world-map-featuring-260nw-2609820493.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.cadastro-box {
+    background-color: #3e5c3e;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.cadastro-box h2 {
+    color: #e6f2e6;
+    margin-bottom: 20px;
+}
+
+.cadastro-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    background-color: #dfeadf;
+}
+
+.btn button {
+    width: 100%;
+    padding: 10px;
+    background-color: #1f2f1f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn button:hover {
+    background-color: #556b2f;}

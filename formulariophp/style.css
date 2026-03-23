@@ -1,0 +1,131 @@
+*{
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.logo img{
+
+    border-radius: 10px;
+    border: 5px, solid, black;
+    
+}
+
+header {
+    background-color: #839074;
+    display: flex;
+    align-items: center;        
+    justify-content: space-between; 
+    padding: 10px;
+}
+
+body{
+    margin: 0px;
+}
+
+.logo{
+    padding-left: 10px;
+}
+
+.btes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+}
+
+
+.banner{
+    background-color: #939e78;
+}
+
+.banner > h1 {
+    text-align: center;
+}
+
+.btes a {
+    background-color: #5f6f52; 
+    color: white;             
+    text-decoration: none;    
+    padding: 10px 20px;        
+    margin: 5px;               
+    border-radius: 8px;       
+    transition: 0.3s;          
+}
+
+.lgn a {
+    background-color: #5f6f52; 
+    color: white;             
+    text-decoration: none;    
+    padding: 10px 20px;        
+    margin: 5px;               
+    border-radius: 8px;       
+    transition: 0.3s;          
+}
+
+.btes a:hover {
+    background-color: #3f4f3a;
+    transform: translateY(-3px) scale(1.05); 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.lgn a:hover {
+    background-color: #3f4f3a;
+    transform: translateY(-3px) scale(1.05); 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.btes{
+    padding-right: 20px;
+}
+
+.posts {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    width: 180px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.card img.flag {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #5f6f52;
+}
+
+.card p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.posts2 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px;
+    flex-wrap: wrap;
+}
+
+.titulo h1{
+    display: flex;
+    justify-content: center;
+    background-color: #939e78;
+}
+
